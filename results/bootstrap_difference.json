@@ -1,0 +1,6 @@
+{
+  "mean_diff_macro_f1 (DTW - conventional)": -0.0007313619787958326,
+  "ci95_low": -0.0059932231141069684,
+  "ci95_high": 0.004436879181491498,
+  "share_of_resamples_where_DTW_not_better": 0.615
+}

@@ -1,0 +1,14 @@
+{
+  "XGBoost": {
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "n_estimators": 150,
+    "min_child_weight": 5
+  },
+  "XGBoost + DTW": {
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "n_estimators": 150,
+    "min_child_weight": 5
+  }
+}

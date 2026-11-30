@@ -1,0 +1,10 @@
+{
+  "weeks": 26,
+  "k": 3,
+  "radius": 4,
+  "rows": 25303,
+  "sequence_building_s": 0.03,
+  "prototype_fitting_s": 44.98,
+  "distance_computation_s": 6.06,
+  "total_dtw_extraction_s": 51.08
+}

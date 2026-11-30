@@ -1,0 +1,7 @@
+step,rows_before,rows_after,rows_removed,pct_removed
+raw data,1067371,1067371,0,0.0
+Drop missing CustomerID,1067371,824364,243007,22.77
+Remove cancellation invoices (C...),824364,805620,18744,2.27
+Remove Quantity <= 0 or UnitPrice <= 0,805620,805549,71,0.01
+Remove non-product stock codes,805549,802634,2915,0.36
+Remove exact duplicate rows,802634,776579,26055,3.25

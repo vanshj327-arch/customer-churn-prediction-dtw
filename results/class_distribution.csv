@@ -1,0 +1,4 @@
+split,Active,At-risk,Inactive,total,Active %,At-risk %,Inactive %
+train,3037,3160,8899,15096,20.1,20.9,58.9
+val,740,858,3353,4951,14.9,17.3,67.7
+test,1141,1146,2969,5256,21.7,21.8,56.5
